@@ -11,7 +11,7 @@ export const AMAZON_TAG_US = "quietofficeguide.com-20";
 export const AMAZON_TAG_ES = "quietofficeguide.com-21";
 
 // Replace with your live AdSense Publisher ID when activated
-export const ADSENSE_CLIENT = process.env.NEXT_PUBLIC_ADSENSE_CLIENT || "ca-pub-0000000000000000";
+export const ADSENSE_CLIENT = process.env.NEXT_PUBLIC_ADSENSE_CLIENT || "ca-pub-1070738569472471";
 
 export const LEGAL_OWNER = {
   name: "CARLOS LINGAN BORJA",

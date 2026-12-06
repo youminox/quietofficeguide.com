@@ -1,10 +1,11 @@
 import type { Metadata } from "next";
+import Script from "next/script";
 import localFont from "next/font/local";
 import "./globals.css";
 import SmoothScroll from "@/components/SmoothScroll";
 import ClientEffects from "@/components/ClientEffects";
 import ChatWidget from "@/components/ChatWidget";
-import { SITE_NAME, SITE_URL } from "@/lib/client-constants";
+import { ADSENSE_CLIENT, SITE_NAME, SITE_URL } from "@/lib/client-constants";
 
 const inter = localFont({
   src: "../fonts/Inter-Variable-latin.woff2",
@@ -41,6 +42,12 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html lang="en-US" className={`${inter.variable} ${outfit.variable}`}>
       <body className="antialiased">
+        <Script
+          async
+          strategy="afterInteractive"
+          src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${ADSENSE_CLIENT}`}
+          crossOrigin="anonymous"
+        />
         <SmoothScroll />
         {children}
         <ClientEffects />
