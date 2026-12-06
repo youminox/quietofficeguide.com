@@ -1,0 +1,296 @@
+[
+  {
+    "id": "felt-acoustic-panels-12pk",
+    "category": "acoustic-panels",
+    "badge": "Best Value Felt Tiles",
+    "brand": "BUBOS / TroyStudio",
+    "title": "High-Density Beveled PET Felt Acoustic Wall Panels (12-Pack, 12x12\")",
+    "subtitle": "NRC 0.85+ recycled polyester felt tiles with clean beveled edges—ideal for taming Zoom and Teams vocal echo without foam crumble.",
+    "specs": {
+      "Size": "12 x 12 x 0.4 in",
+      "Coverage": "12 sq ft / pack",
+      "Rating": "NRC 0.85+"
+    },
+    "features": [
+      "Odorless, non-toxic recycled PET felt safe for enclosed home offices",
+      "Clean beveled edges double as pinboard space for notes",
+      "Lightweight mounting with removable Command strips for renters"
+    ],
+    "queryUS": "high density acoustic felt wall panels 12 pack 12x12",
+    "queryES": "paneles acusticos fieltro alta densidad 12 pack",
+    "ctaLabel": "Check Price on Amazon"
+  },
+  {
+    "id": "wood-slat-acoustic-panels",
+    "category": "acoustic-panels",
+    "badge": "Executive Video Backdrop",
+    "brand": "WoodUpp / Art3d",
+    "title": "Fluted Oak Wood Slat Acoustic Wall Panels (2-Pack, 94.5x23.6\")",
+    "subtitle": "Real wood veneer over thick acoustic felt backing—absorbs mid-high speech reflections while looking sharp on webcam.",
+    "specs": {
+      "Size": "94.5 x 23.6 in",
+      "Coverage": "31 sq ft / pack",
+      "Backing": "Acoustic PET Felt"
+    },
+    "features": [
+      "Architectural walnut or natural oak finish elevates any background",
+      "Dual-layer absorption + diffusion cuts harsh slap-back echo",
+      "Cuts easily to fit outlets and baseboards"
+    ],
+    "queryUS": "fluted wood slat acoustic wall panels oak",
+    "queryES": "paneles acusticos listones madera roble",
+    "ctaLabel": "View Wood Slat Panels"
+  },
+  {
+    "id": "fiberglass-broadband-panels",
+    "category": "acoustic-panels",
+    "badge": "Pro Broadband Absorption",
+    "brand": "ATS Acoustics / GIK",
+    "title": "2-Inch Fabric-Wrapped Fiberglass Acoustic Panels (24x48\")",
+    "subtitle": "Deep 2-inch mineral wool or rigid fiberglass core engineered for muddy lower-mid vocal resonance.",
+    "specs": {
+      "Size": "24 x 48 x 2 in",
+      "Coverage": "8 sq ft / panel",
+      "Rating": "NRC 1.00"
+    },
+    "features": [
+      "Absorbs down into 250 Hz speech fundamentals where thin foam fails",
+      "Solid wood internal frame with flush wall-mounting hardware",
+      "Acoustically transparent Guilford of Maine style weave"
+    ],
+    "queryUS": "2 inch fabric wrapped fiberglass acoustic panels 24x48",
+    "queryES": "paneles acusticos lana de roca 5cm tela",
+    "ctaLabel": "See Broadband Panels"
+  },
+  {
+    "id": "corner-bass-traps-4pk",
+    "category": "acoustic-panels",
+    "badge": "Corner Resonance Control",
+    "brand": "Auralex / TroyStudio",
+    "title": "High-Density Corner Acoustic Bass Traps (4-Pack)",
+    "subtitle": "Targets low-frequency boominess that builds up in 90-degree drywall corners of small spare-bedroom offices.",
+    "specs": {
+      "Size": "12 x 12 x 24 in",
+      "Mount": "Vertical Wall Corners",
+      "Target": "Low-Mid Boom"
+    },
+    "features": [
+      "Reduces boxy vocal tone in small square bedrooms",
+      "Pairs with 2-inch wall panels at first reflection points",
+      "Easy corner adhesive or T-pin installation"
+    ],
+    "queryUS": "corner acoustic bass traps 4 pack home studio",
+    "queryES": "trampas de graves esquinas acusticas 4 pack",
+    "ctaLabel": "Check Bass Traps"
+  },
+  {
+    "id": "silicone-door-sweep-bottom",
+    "category": "door-seals",
+    "badge": "#1 Door Gap Blocker",
+    "brand": "Holikme / M-D Building",
+    "title": "Heavy-Duty Silicone Under-Door Acoustic Sweep & Draft Stopper",
+    "subtitle": "Seals the 1/2-inch to 1-inch gap beneath interior doors where hallway voices, pets, and TV noise leak directly in.",
+    "specs": {
+      "Length": "39 in (Trim-to-Fit)",
+      "Seal": "Triple-Baffle Silicone",
+      "Install": "Peel & Stick / Screw"
+    },
+    "features": [
+      "Triple-fin silicone chambers block airborne speech frequencies",
+      "Flexible bottom lip glides over hardwood, tile, and low-pile carpet",
+      "Installs in under 10 minutes with scissors"
+    ],
+    "queryUS": "heavy duty silicone acoustic door sweep bottom seal",
+    "queryES": "burlete bajo puerta acustico silicona triple",
+    "ctaLabel": "Shop Door Sweeps"
+  },
+  {
+    "id": "epdm-door-frame-weatherstrip",
+    "category": "door-seals",
+    "badge": "Perimeter Frame Seal",
+    "brand": "Frost King / Duck",
+    "title": "Self-Adhesive EPDM Rubber D-Profile Door Jamb Weatherstripping",
+    "subtitle": "Compresses against the door stop on all three perimeter sides to eliminate light and sound leaks around rattling doors.",
+    "specs": {
+      "Length": "17–33 ft Roll",
+      "Material": "Closed-Cell EPDM",
+      "Profile": "D-Shape / Kerf"
+    },
+    "features": [
+      "Closed-cell EPDM rubber outlasts cheap open-cell foam tape",
+      "Stops door rattle from HVAC pressure changes",
+      "Renter-friendly peel-and-stick backing"
+    ],
+    "queryUS": "EPDM rubber weatherstripping door frame soundproof",
+    "queryES": "burlete goma EPDM marco puerta aislamiento",
+    "ctaLabel": "Check Frame Seals"
+  },
+  {
+    "id": "door-soundproofing-blanket",
+    "category": "door-seals",
+    "badge": "Hollow-Core Door Fix",
+    "brand": "Audimute / VocalBoothToGo",
+    "title": "Heavyweight Acoustic Door Cover & Sound-Dampening Blanket",
+    "subtitle": "Adds mass and absorption across thin hollow-core interior doors without permanent drilling.",
+    "specs": {
+      "Size": "36 x 84 in",
+      "Weight": "9–12 lbs",
+      "Mount": "Over-Door Hooks"
+    },
+    "features": [
+      "Hangs over standard interior doors in seconds for renters",
+      "Dramatically cuts hallway chatter and kitchen noise",
+      "Doubles as a rear-wall absorber behind your webcam"
+    ],
+    "queryUS": "soundproof door blanket acoustic door cover",
+    "queryES": "manta acustica puerta insonorizacion",
+    "ctaLabel": "View Door Blankets"
+  },
+  {
+    "id": "dynamic-usb-podcast-mic",
+    "category": "microphones",
+    "badge": "Best Mic for Echoey Rooms",
+    "brand": "Shure / Samson",
+    "title": "Cardioid Dynamic USB/XLR Microphone for Video Calls (MV7+ / Q2U)",
+    "subtitle": "Dynamic cardioid pickup rejects off-axis room echo, ceiling fans, and mechanical keyboards far better than condenser mics.",
+    "specs": {
+      "Type": "Dynamic Cardioid",
+      "Ports": "USB-C + XLR",
+      "Rejection": "Off-Axis Echo"
+    },
+    "features": [
+      "Keeps your voice crisp and broadcast-warm even in untreated rooms",
+      "Plug-and-play USB-C works natively with Zoom, Teams, and Mac/PC",
+      "Built-in headphone jack for zero-latency monitoring"
+    ],
+    "queryUS": "dynamic USB XLR cardioid microphone video calls",
+    "queryES": "microfono dinamico USB XLR cardioide",
+    "ctaLabel": "Check Dynamic Mics"
+  },
+  {
+    "id": "low-profile-mic-boom-arm",
+    "category": "microphones",
+    "badge": "Webcam-Friendly Boom",
+    "brand": "Elgato / FIFINE",
+    "title": "Low-Profile Desk Microphone Boom Arm with Shock Mount",
+    "subtitle": "Routes underneath your monitor so your microphone sits 5 inches from your mouth without blocking your face on camera.",
+    "specs": {
+      "Clearance": "Under-Monitor",
+      "Thread": "3/8\" & 5/8\"",
+      "Cable": "Hidden Channel"
+    },
+    "features": [
+      "Eliminates desk thumps and typing vibrations via isolation",
+      "Maintains clean camera framing for client calls",
+      "All-metal clamp fits desks up to 2.4 inches thick"
+    ],
+    "queryUS": "low profile microphone boom arm desk clamp",
+    "queryES": "brazo microfono perfil bajo escritorio",
+    "ctaLabel": "See Boom Arms"
+  },
+  {
+    "id": "desktop-mic-isolation-shield",
+    "category": "microphones",
+    "badge": "Portable Vocal Booth",
+    "brand": "Aokeo / Moukey",
+    "title": "Foldable Desktop Microphone Acoustic Isolation Shield",
+    "subtitle": "Compact 3-to-5 panel acoustic foam shield that wraps behind your mic to block immediate monitor and wall bounce.",
+    "specs": {
+      "Panels": "3 or 5 Folding",
+      "Mount": "Desk Stand / Boom",
+      "Use": "Travel & Small Desks"
+    },
+    "features": [
+      "Great supplemental fix when you cannot mount wall panels",
+      "Folds flat for storage or travel setups",
+      "Includes pop filter and 5/8\" adapter"
+    ],
+    "queryUS": "desktop microphone isolation shield acoustic",
+    "queryES": "pantalla acustica microfono escritorio",
+    "ctaLabel": "View Mic Shields"
+  },
+  {
+    "id": "acoustic-window-curtains",
+    "category": "window-floor",
+    "badge": "Glass Echo Dampener",
+    "brand": "NICETOWN / Deconovo",
+    "title": "Heavyweight Triple-Weave Acoustic Blackout Curtains",
+    "subtitle": "Replaces bare blinds with dense fabric folds that absorb harsh window reflections and soften street traffic.",
+    "specs": {
+      "Material": "Triple-Weave Poly",
+      "Length": "84 / 96 in",
+      "Benefit": "Echo + Glare Control"
+    },
+    "features": [
+      "Stops glass slap-back echo on side windows",
+      "Reduces screen glare during daytime video calls",
+      "Machine washable and renter-friendly on tension rods"
+    ],
+    "queryUS": "heavyweight soundproof acoustic blackout curtains",
+    "queryES": "cortinas acusticas aislantes ruido opacas",
+    "ctaLabel": "Shop Acoustic Curtains"
+  },
+  {
+    "id": "thick-office-area-rug-pad",
+    "category": "window-floor",
+    "badge": "Floor Bounce Fix",
+    "brand": "Mohawk Home / Safavieh",
+    "title": "High-Pile Area Rug + Dense Felt Acoustic Rug Pad",
+    "subtitle": "Breaks up parallel floor-to-ceiling flutter echo in hardwood or laminate home offices.",
+    "specs": {
+      "Thickness": "0.5 in Pad + Rug",
+      "Sizes": "5x7 / 8x10 ft",
+      "Floor": "Hardwood & Tile"
+    },
+    "features": [
+      "Cuts rolling chair rumble and footstep resonance",
+      "Dense felt rug pad adds meaningful high-frequency absorption",
+      "Instant acoustic upgrade with zero wall mounting"
+    ],
+    "queryUS": "thick felt rug pad soundproofing hardwood floor",
+    "queryES": "base alfombra fieltro grueso aislamiento acustico",
+    "ctaLabel": "Check Rug Pads"
+  },
+  {
+    "id": "desk-felt-divider-screen",
+    "category": "layout-diy",
+    "badge": "Renter-Friendly Desk Shield",
+    "brand": "Stand Up Desk Store / VIVO",
+    "title": "Clamp-On Acoustic PET Felt Desk Privacy & Sound Divider",
+    "subtitle": "Attaches directly to standing or sitting desks—creates a localized absorption zone without touching apartment walls.",
+    "specs": {
+      "Width": "48 or 60 in",
+      "Mount": "Desk Clamp",
+      "Core": "Recycled PET Felt"
+    },
+    "features": [
+      "Zero wall damage—100% lease-safe for apartments",
+      "Blocks monitor rear reflections and room chatter",
+      "Includes cable pass-through cutouts"
+    ],
+    "queryUS": "clamp on acoustic desk privacy panel PET felt",
+    "queryES": "panel acustico separador escritorio fieltro",
+    "ctaLabel": "View Desk Dividers"
+  },
+  {
+    "id": "removable-acoustic-mounting-tape",
+    "category": "layout-diy",
+    "badge": "Wall-Safe Mounting",
+    "brand": "3M Command / Gorilla",
+    "title": "Heavy-Duty Removable Picture Hanging Strips for Acoustic Panels",
+    "subtitle": "Holds lightweight felt and foam panels securely to painted drywall and peels off cleanly on move-out day.",
+    "specs": {
+      "Hold": "Up to 16 lbs / set",
+      "Removal": "Damage-Free Pull Tab",
+      "Surface": "Painted Drywall"
+    },
+    "features": [
+      "Prevents drywall peeling when removing acoustic tiles",
+      "Pairs with cardboard backing squares for foam panels",
+      "No nails, anchors, or spackle required"
+    ],
+    "queryUS": "3M Command large picture hanging strips bulk pack",
+    "queryES": "tiras adhesivas removibles pared sin danos",
+    "ctaLabel": "Shop Mounting Strips"
+  }
+]

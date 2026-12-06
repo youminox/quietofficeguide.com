@@ -1,0 +1,84 @@
+{
+  "id": 101,
+  "type": "informational",
+  "cluster": "acoustic-wall-panels",
+  "slug": "how-acoustic-wall-panels-reduce-speech-echo-in-small-rooms",
+  "primaryKeyword": "how acoustic wall panels reduce speech echo in small rooms",
+  "title": "How Acoustic Wall Panels Reduce Speech Echo in Small Rooms",
+  "metaDescription": "Learn how porous acoustic wall panels convert vocal sound waves into trace heat, eliminate slap-back flutter echo, and clean up Zoom and Teams audio.",
+  "quickAnswer": "Acoustic wall panels reduce speech echo through porous absorption: as sound waves in the 300 Hz to 4,000 Hz voice band pass through dense PET felt or mineral wool fibers, friction converts kinetic acoustic energy into negligible heat, preventing hard drywall from bouncing your voice back into your microphone milliseconds later.",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "readingMinutes": 6,
+  "image": {
+    "src": "/images/articles/how-acoustic-wall-panels-reduce-speech-echo-in-small-rooms.webp",
+    "alt": "Close-up of beveled acoustic felt wall panels mounted beside a dynamic home office microphone",
+    "width": 800,
+    "height": 450
+  },
+  "amazonProductIds": [
+    "felt-acoustic-panels-12pk",
+    "dynamic-usb-podcast-mic",
+    "wood-slat-acoustic-panels"
+  ],
+  "targetTransactionalSlug": "best-acoustic-panels-for-home-office",
+  "relatedSlugs": [
+    "best-acoustic-panels-for-home-office",
+    "what-nrc-rating-means-for-home-office-acoustic-panels",
+    "where-to-place-acoustic-panels-for-maximum-echo-reduction"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "The Physics of Slap-Back Echo in a Spare Bedroom"
+    },
+    {
+      "type": "p",
+      "text": "In an untreated US spare bedroom (typically 9x11 ft or 10x12 ft with 8-foot painted drywall), sound travels at roughly 1,125 feet per second. When you speak on a video call, your voice hits the front wall behind your monitor in under 3 milliseconds, reflects to the back wall, and bounces repeatedly between parallel surfaces."
+    },
+    {
+      "type": "p",
+      "text": "Even though your brain tunes out short reflections in person, a desk or laptop microphone captures both your direct voice and dozens of delayed reflections. That overlap creates the hollow, distant 'bathroom' tone clients hear on Zoom."
+    },
+    {
+      "type": "h2",
+      "text": "Why Porous Fiber Density Matters for Human Speech"
+    },
+    {
+      "type": "p",
+      "text": "Porous absorbers—such as compressed recycled PET felt, fiberglass, or mineral wool—do not 'block' sound like a concrete wall. Instead, they allow air molecules oscillating with sound pressure to enter microscopic air pockets. Friction against the fibers slows particle velocity, turning acoustic energy into micro-amounts of heat."
+    },
+    {
+      "type": "table",
+      "headers": ["Frequency Band", "Vocal Role", "1-in Foam", "0.4-in High-Density PET Felt", "2-in Fiberglass"],
+      "rows": [
+        ["250–500 Hz", "Vocal warmth & chestiness", "Low", "Moderate", "High"],
+        ["500–2,000 Hz", "Core speech intelligibility", "Moderate", "High (NRC 0.85+)", "Very High"],
+        ["2,000–4,000 Hz", "Consonant clarity", "High", "High", "Very High"]
+      ]
+    },
+    {
+      "type": "callout",
+      "title": "Absorption vs. Soundproofing",
+      "text": "Acoustic panels improve sound clarity inside the room. They will not stop loud TV or hallway noise from entering through a hollow-core door—you need perimeter weatherstripping and an under-door sweep for isolation."
+    },
+    {
+      "type": "h2",
+      "text": "How Much Wall Area Do You Actually Need to Treat?"
+    },
+    {
+      "type": "p",
+      "text": "You never need to cover 100% of your walls. Covering 15% to 25% of net wall area—focused behind your monitor, at side reflection points, and on the rear wall—cuts reverberation time (RT60) from ~0.8 seconds down to ~0.35 seconds without making the room feel unnaturally dead. Use our [Acoustic Panel & Cost Calculator](/#calculator) to get an exact pack count for your dimensions, or compare top-rated options in our [Best Acoustic Panels for Home Office](/best-acoustic-panels-for-home-office/) guide."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Why does my voice sound echoey on Zoom even if my office has carpet?",
+      "a": "Carpet absorbs floor-to-ceiling bounce, but parallel painted drywall at ear height still creates strong horizontal slap-back echo right across your microphone."
+    },
+    {
+      "q": "Can I test if my walls need panels before buying?",
+      "a": "Yes. Stand at your desk and clap your hands sharply once. If you hear a metallic 'zing' or flutter ring for half a second, treating your first reflection points will make an immediate difference."
+    }
+  ]
+}

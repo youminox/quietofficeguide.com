@@ -1,0 +1,58 @@
+[
+  {
+    "slug": "acoustic-wall-panels",
+    "name": "Acoustic Wall Panels & Felt Tiles",
+    "shortName": "Wall Panels",
+    "description": "PET felt tiles, fluted wood slat panels, fiberglass absorbers, and corner bass traps to stop video call echo.",
+    "badge": "Cluster 01"
+  },
+  {
+    "slug": "door-soundproofing",
+    "name": "Door Seals, Sweeps & Gap Blockers",
+    "shortName": "Door Seals",
+    "description": "Under-door silicone sweeps, EPDM perimeter weatherstripping, and acoustic door covers for interior home office doors.",
+    "badge": "Cluster 02"
+  },
+  {
+    "slug": "video-call-echo",
+    "name": "Video Call Echo & Room Diagnostics",
+    "shortName": "Call Echo",
+    "description": "Fix Zoom, Teams, and Google Meet reverb, clap-test diagnostics, and first-reflection placement strategies.",
+    "badge": "Cluster 03"
+  },
+  {
+    "slug": "microphones-desk-gear",
+    "name": "Microphones & Desk Audio Gear",
+    "shortName": "Mics & Desk",
+    "description": "Dynamic cardioid USB/XLR mics, low-profile boom arms, shock mounts, and desktop isolation shields.",
+    "badge": "Cluster 04"
+  },
+  {
+    "slug": "ceiling-floor-windows",
+    "name": "Ceiling, Floor & Window Absorption",
+    "shortName": "Windows & Floors",
+    "description": "Heavyweight acoustic curtains, thick felt rug pads, and ceiling cloud strategies for hard-surface rooms.",
+    "badge": "Cluster 05"
+  },
+  {
+    "slug": "layout-diy-acoustics",
+    "name": "Office Layout & DIY Acoustic Fixes",
+    "shortName": "Layout & DIY",
+    "description": "Desk orientation, bookshelf diffusers, clamp-on desk dividers, and practical room-arrangement wins.",
+    "badge": "Cluster 06"
+  },
+  {
+    "slug": "renter-apartment-fixes",
+    "name": "Renter & Apartment Soundproofing",
+    "shortName": "Renters",
+    "description": "Damage-free Command strip mounting, freestanding acoustic screens, and lease-safe door sealing.",
+    "badge": "Cluster 07"
+  },
+  {
+    "slug": "acoustic-math-budgeting",
+    "name": "Acoustic Math, Coverage & Budgeting",
+    "shortName": "Math & Budget",
+    "description": "How to calculate square footage, target coverage percentages, pack counts, and cost-per-square-foot budgets.",
+    "badge": "Cluster 08"
+  }
+]
